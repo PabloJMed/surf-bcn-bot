@@ -2915,3 +2915,57 @@ run_date,day,spot,level,heff,wave_height,period,t_estimated,wave_dir,wind_kmh,wi
 2026-12-16,2026-12-17,sitges,principiante,0.69,0.69,5.0,0,187,3,96,calma,5.02,yellow,14-17,periodo corto (5 s),0,1,14-17
 2026-12-16,2026-12-17,sitges,intermedio,0.69,0.69,5.0,0,187,3,96,calma,4.92,yellow,14-17,"pequeño para tu nivel (0,7 m)",0,0,
 2026-12-16,2026-12-17,sitges,avanzado,0.69,0.69,5.0,0,187,3,96,calma,4.80,yellow,14-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-17,masnou,principiante,0.38,0.48,4.2,0,185,6,146,de mar,0.58,red,,viento de mar 6 km/h,0,0,
+2026-12-17,2026-12-17,masnou,intermedio,0.38,0.48,4.2,0,185,6,146,de mar,1.32,red,,viento de mar 6 km/h,0,0,
+2026-12-17,2026-12-17,masnou,avanzado,0.28,0.38,4.2,0,191,5,51,calma,3.25,red,,"pequeño para tu nivel (0,3 m)",0,0,
+2026-12-17,2026-12-17,montgat,principiante,0.34,0.44,4.2,0,188,5,58,calma,1.87,red,,"pequeño para tu nivel (0,3 m)",0,0,
+2026-12-17,2026-12-17,montgat,intermedio,0.34,0.44,4.2,0,188,5,58,calma,3.29,red,,"pequeño para tu nivel (0,3 m)",0,0,
+2026-12-17,2026-12-17,montgat,avanzado,0.34,0.44,4.2,0,188,5,58,calma,3.29,red,,"pequeño para tu nivel (0,3 m)",0,0,
+2026-12-17,2026-12-17,bogatell,principiante,0.37,0.48,4.7,0,192,5,58,calma,2.77,red,,"pequeño para tu nivel (0,4 m)",0,0,
+2026-12-17,2026-12-17,bogatell,intermedio,0.37,0.48,4.7,0,192,5,58,calma,3.65,red,,"pequeño para tu nivel (0,4 m)",0,0,
+2026-12-17,2026-12-17,bogatell,avanzado,0.37,0.48,4.7,0,192,5,58,calma,3.65,red,,"pequeño para tu nivel (0,4 m)",0,0,
+2026-12-17,2026-12-17,barceloneta,principiante,0.38,0.52,4.7,0,192,5,58,calma,2.84,red,,"pequeño para tu nivel (0,4 m)",0,0,
+2026-12-17,2026-12-17,barceloneta,intermedio,0.38,0.52,4.7,0,192,5,58,calma,3.65,red,,"pequeño para tu nivel (0,4 m)",0,0,
+2026-12-17,2026-12-17,barceloneta,avanzado,0.38,0.52,4.7,0,192,5,58,calma,3.65,red,,"pequeño para tu nivel (0,4 m)",0,0,
+2026-12-17,2026-12-17,prat,principiante,0.70,0.72,4.8,0,193,2,68,calma,4.50,yellow,16-17,"periodo corto (4,8 s)",0,0,
+2026-12-17,2026-12-17,prat,intermedio,0.70,0.72,4.8,0,193,2,68,calma,4.80,yellow,16-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-17,prat,avanzado,0.70,0.72,4.8,0,193,2,68,calma,4.80,yellow,16-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-17,castelldefels,principiante,0.58,0.66,4.8,0,192,2,68,calma,4.50,yellow,16-17,"periodo corto (4,8 s)",0,0,
+2026-12-17,2026-12-17,castelldefels,intermedio,0.58,0.66,4.8,0,192,2,68,calma,4.80,yellow,16-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-17,castelldefels,avanzado,0.58,0.66,4.8,0,192,2,68,calma,4.80,yellow,16-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-17,ginesta,principiante,0.57,0.62,4.7,0,193,10,63,cruzado,3.40,red,,"periodo corto (4,7 s)",0,0,
+2026-12-17,2026-12-17,ginesta,intermedio,0.61,0.66,4.8,0,192,11,35,terral,4.07,red,,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-17,ginesta,avanzado,0.61,0.66,4.8,0,192,11,35,terral,3.75,red,,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-17,garraf,principiante,0.66,0.66,4.8,0,191,11,35,terral,4.50,yellow,16-17,"periodo corto (4,8 s)",0,0,
+2026-12-17,2026-12-17,garraf,intermedio,0.66,0.66,4.8,0,191,11,35,terral,4.80,yellow,16-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-17,garraf,avanzado,0.66,0.66,4.8,0,191,11,35,terral,4.80,yellow,16-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-17,sitges,principiante,0.64,0.64,4.8,0,189,8,18,terral,4.50,yellow,16-17,"periodo corto (4,8 s)",0,0,
+2026-12-17,2026-12-17,sitges,intermedio,0.64,0.64,4.8,0,189,8,18,terral,4.80,yellow,16-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-17,sitges,avanzado,0.64,0.64,4.8,0,189,8,18,terral,4.80,yellow,16-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-18,masnou,principiante,0.64,0.98,7.0,0,198,18,268,terral,8.04,green,12-17,,1,3,12-17
+2026-12-17,2026-12-18,masnou,intermedio,0.62,0.96,6.9,0,199,18,268,terral,6.05,yellow,11-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-18,masnou,avanzado,0.62,0.96,6.9,0,199,18,268,terral,5.70,yellow,11-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-18,montgat,principiante,0.60,0.94,6.6,0,200,15,260,terral,7.05,green,9-17,,1,2,9-17
+2026-12-17,2026-12-18,montgat,intermedio,0.60,0.94,6.6,0,200,15,260,terral,5.54,yellow,9-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-18,montgat,avanzado,0.60,0.94,6.6,0,200,15,260,terral,5.37,yellow,9-17,"pequeño para tu nivel (0,6 m)",0,0,
+2026-12-17,2026-12-18,bogatell,principiante,0.71,1.03,7.0,0,201,15,261,terral,6.88,green,10-17,,1,2,10-17
+2026-12-17,2026-12-18,bogatell,intermedio,0.82,1.15,7.5,0,199,17,255,cruzado,5.51,yellow,10-17,"pequeño para tu nivel (0,7 m)",1,1,14-17
+2026-12-17,2026-12-18,bogatell,avanzado,0.71,1.03,7.0,0,201,15,261,terral,5.09,yellow,10-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-18,barceloneta,principiante,0.66,1.08,6.8,0,202,15,260,terral,7.55,green,9-17,,1,3,9-17
+2026-12-17,2026-12-18,barceloneta,intermedio,0.81,1.25,7.5,0,199,17,255,terral,6.06,yellow,9-17,"pequeño para tu nivel (0,7 m)",1,2,14-17
+2026-12-17,2026-12-18,barceloneta,avanzado,0.66,1.08,6.8,0,202,15,260,terral,5.51,yellow,9-17,"pequeño para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-18,prat,principiante,0.82,1.04,6.3,0,212,11,266,cruzado,5.26,yellow,9-13,viento cruzado 11 km/h,0,1,9-13
+2026-12-17,2026-12-18,prat,intermedio,1.04,1.23,7.2,0,205,15,256,cruzado,5.90,yellow,9-17,viento cruzado 16 km/h,1,1,11-17
+2026-12-17,2026-12-18,prat,avanzado,1.20,1.40,7.5,0,204,16,248,cruzado,5.13,yellow,9-17,viento cruzado 16 km/h,1,1,15-17
+2026-12-17,2026-12-18,castelldefels,principiante,0.75,0.98,6.5,0,204,12,265,cruzado,6.92,green,9-14,,1,2,9-14
+2026-12-17,2026-12-18,castelldefels,intermedio,0.93,1.18,7.3,0,201,16,256,cruzado,6.12,yellow,9-17,viento cruzado 16 km/h,1,2,12-17
+2026-12-17,2026-12-18,castelldefels,avanzado,0.84,1.08,6.9,0,203,14,259,cruzado,5.10,yellow,9-17,viento cruzado 16 km/h,0,0,
+2026-12-17,2026-12-18,ginesta,principiante,0.70,0.92,5.5,0,209,14,276,terral,0.00,danger,,"demasiado grande para tu nivel (0,7 m)",0,0,
+2026-12-17,2026-12-18,ginesta,intermedio,0.85,1.03,6.9,0,202,15,272,terral,5.85,yellow,8-14,viento cruzado 14 km/h,1,1,11-14
+2026-12-17,2026-12-18,ginesta,avanzado,0.78,0.97,6.4,0,205,15,276,cruzado,5.12,yellow,8-14,viento cruzado 14 km/h,0,0,
+2026-12-17,2026-12-18,garraf,principiante,0.92,0.96,6.7,0,199,14,274,cruzado,5.10,yellow,11-13,viento cruzado 15 km/h,0,1,11-13
+2026-12-17,2026-12-18,garraf,intermedio,1.05,1.09,7.2,0,199,17,264,cruzado,5.68,yellow,11-17,viento cruzado 22 km/h,1,1,11-17
+2026-12-17,2026-12-18,garraf,avanzado,1.05,1.09,7.2,0,199,17,264,cruzado,4.99,yellow,11-17,viento cruzado 22 km/h,0,0,
+2026-12-17,2026-12-18,sitges,principiante,0.84,0.89,6.4,0,196,8,294,terral,7.07,green,8-14,,1,2,8-14
+2026-12-17,2026-12-18,sitges,intermedio,0.92,0.98,6.7,0,196,9,280,terral,6.93,green,8-17,,1,2,8-17
+2026-12-17,2026-12-18,sitges,avanzado,0.92,0.98,6.7,0,196,9,280,terral,5.41,yellow,8-17,"pequeño para tu nivel (0,9 m)",0,0,
